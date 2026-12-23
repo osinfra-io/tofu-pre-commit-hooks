@@ -3,11 +3,11 @@ module tofu-pre-commit-hooks
 go 1.27.4
 
 require (
-	github.com/charmbracelet/x/ansi v0.12.0
+	github.com/charmbracelet/x/ansi v0.12.1
 	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/open-policy-agent/conftest v0.71.1
 	github.com/open-policy-agent/opa v1.22.4
-	github.com/zclconf/go-cty v1.20.0
+	github.com/zclconf/go-cty v1.20.1
 	go.yaml.in/yaml/v3 v3.0.6
 	golang.org/x/term v0.49.0
 )
